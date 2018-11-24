@@ -20,3 +20,4 @@ El contador de programa siempre apunta a la dirección en memoria de la instrucc
 
 ## Véase también
 1. [Conjunto de instrucciones](https://github.com/Mivip-org/mivip/wiki/Conjunto-de-instrucciones)
+2. [Diccionario hexadecimal](https://github.com/Mivip-org/mivip/wiki/Diccionario-hexadecimal)
