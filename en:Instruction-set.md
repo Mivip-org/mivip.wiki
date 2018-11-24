@@ -23,4 +23,4 @@ The instructions are not of a fixed width, their size can vary from 8 to 24 bits
 
 ## See also
 1. [Registers](https://github.com/Mivip-org/mivip/wiki/en:Registers)
-2. [Video memory](https://github.com/Mivip-org/mivip/wiki/en:Memory#Video-memory)
+2. [Video memory](https://github.com/Mivip-org/mivip/wiki/en:Video-memory)
