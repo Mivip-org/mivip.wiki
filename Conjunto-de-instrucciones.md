@@ -26,4 +26,4 @@ Las instrucciones no son de un ancho fijo, sino que su tamaño puede variar de 8
 2. [Memoria de video](https://github.com/Mivip-org/mivip/wiki/Memoria-de-video)
 
 ## Notas
-&nbsp;&nbsp;<sup id="1-note">[1.](#1-link)</sup> En el caso de querer mover un caracter a la memoria de video también se debe usar esta instrucción, poniendo en el primer parámetro la posición de memoria a la que se desea mover el valor hexadecimal del caracter.
+&nbsp;&nbsp;<sup id="1-note">[1.](#1-link)</sup> En el caso de querer mover un carácter a la memoria de video también se debe usar esta instrucción, poniendo en el primer parámetro la posición de memoria a la que se desea mover el valor hexadecimal del carácter.
