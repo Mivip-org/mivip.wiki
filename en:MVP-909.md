@@ -4,7 +4,7 @@
 
 The MVP-909 is a 8-bit MISC (Minimal Instruction Set Computer) microcontroller prototype. It really is a specification, because is currently no real implementation of it.
 
-The MVP-909 follows von Neumann's model and has 256 bytes of RAM memory, of which the last 25 (from `0xe7` to` 0xff`) are destined for an internal video memory.
+The MVP-909 follows von Neumann's model and has 256 bytes of RAM memory, of which the last 25 (from `0xe7` to `0xff`) are destined for an internal video memory.
 
 The words in the MVP-909 are 8 bits, while the length of the instructions can vary from 8 to 24 bits. the microcontroller has:
 + A homonym processor
