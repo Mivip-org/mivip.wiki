@@ -4,7 +4,7 @@ El conjunto de instrucciones mivip es muy reducido, solamente cuenta con 8 instr
 ## Largo de las instrucciones
 Las instrucciones no son de un ancho fijo, sino que su tamaño puede variar de 8 a 24 bits.
 
-## Enumerado de instrucciones
+## Lista de instrucciones
 ### Instrucciones generales
 + `hlt`: Le dice al procesador que pare la ejecución.
 + `nop`: No tiene efecto. Útil para depuración.
