@@ -8,7 +8,7 @@ The MVP-909 follows von Neumann's model and has 256 bytes of RAM memory, of whic
 
 The words in the MVP-909 are 8 bits, while the length of the instructions can vary from 8 to 24 bits. the microcontroller has:
 + A homonym processor
-+ A ROM memory of 256 bytes.
++ A EEPROM memory of 256 bytes.
 + A 4.096KHz internal clock.
 + An AD (analog-digital) converter.
 
