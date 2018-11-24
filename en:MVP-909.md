@@ -21,7 +21,7 @@ The processor includes:
 ## Instruction set
 &nbsp;&nbsp;&nbsp;&nbsp;_Main article: [Instruction set](https://github.com/Mivip-org/mivip/wiki/en:Instruction-set)_
 
-The mivip instruction set is very reduced. It only has height instructions, , although it is believed that it will expand at some point. These instructions are:
+The mivip instruction set is very reduced. It only has height instructions, although it is believed that it will expand at some point. These instructions are:
 + mov
 + hlt
 + inc
