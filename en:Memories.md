@@ -1,3 +1,4 @@
+![](https://user-images.githubusercontent.com/31870298/48855997-09ca5d80-ed94-11e8-9e06-00e17afa2b85.png)    
 The MVP-909 microcontroller has two types of memory: RAM and EEPROM. Both memories have 256 bytes of capacity, but they perform different tasks.
 
 ## RAM
