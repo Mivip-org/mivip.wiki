@@ -18,7 +18,7 @@ Las instrucciones no son de un ancho fijo, sino que su tamaño puede variar de 8
 + `sub`: Resta el valor del registro indicado como primer parámetro menos el valor hexadecimal indicado en el segundo parámetro y almacena el resultado en dicho registro.
 
 ### Instrucciones de conteo
-+ `inc`: Incremta el valor del registro indicado como primer argumento.
++ `inc`: Incrementa el valor del registro indicado como primer argumento.
 + `dec`: Decremta el valor del registro indicado como primer argumento.
 
 ## Véase también
