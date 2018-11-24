@@ -1,7 +1,7 @@
 El microcontrolador MVP-909 cuenta con dos tipos de memoria: RAM y EEPROM. Ambas memorias tienen 256 bytes de capacidad, pero desempeñan diferentes tareas en el funcionamiento general.
 
 ## Memoria RAM
-Es la Memoria de Accesso Aleatorio y en ella se carga el programa entero antes de ser ejecutado. De ella se va leyendo y ejecutando instrucción por instrucción.
+Es la Memoria de Acceso Aleatorio y en ella se carga el programa entero antes de ser ejecutado. De ella se va leyendo y ejecutando instrucción por instrucción.
 
 ### Memoria de video
 &nbsp;&nbsp;&nbsp;&nbsp;_Artículo principal: [Memoria de video](https://github.com/Mivip-org/mivip/wiki/Memoria-de-video)_
