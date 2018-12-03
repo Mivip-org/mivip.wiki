@@ -1,0 +1,8 @@
+[Inicio](https://github.com/Mivip-org/mivip/wiki/Home) ([English](https://github.com/Mivip-org/mivip/wiki/Home))    
+[Conjunto de instrucciones](https://github.com/Mivip-org/mivip/wiki/Conjunto-de-instrucciones) ([English](https://github.com/Mivip-org/mivip/wiki/en:Instruction-set))    
+[Diccionario hexadecimal](https://github.com/Mivip-org/mivip/wiki/Diccionario-hexadecimal) ([English](https://github.com/Mivip-org/mivip/wiki/en:Hexadecimal-dictionary))    
+[Memoria de video](https://github.com/Mivip-org/mivip/wiki/Memoria-de-video) ([English](https://github.com/Mivip-org/mivip/wiki/en:Video-memory))    
+[Memorias](https://github.com/Mivip-org/mivip/wiki/Memorias) ([English](https://github.com/Mivip-org/mivip/wiki/en:Memories))    
+[MVP-909](https://github.com/Mivip-org/mivip/wiki/MVP-909) ([English](https://github.com/Mivip-org/mivip/wiki/en:MVP-909))    
+[Pinouts](https://github.com/Mivip-org/mivip/wiki/Pinouts) ([English](https://github.com/Mivip-org/mivip/wiki/en:Pinouts))    
+[Registros](https://github.com/Mivip-org/mivip/wiki/Registros) ([English](https://github.com/Mivip-org/mivip/wiki/en:Registers))    
