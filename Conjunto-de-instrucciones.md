@@ -10,7 +10,7 @@ Las instrucciones no son de un ancho fijo, sino que su tamaño puede variar de 8
 + `nop`: No tiene efecto. Útil para depuración.
 
 ### Instrucciones de memoria
-+ `mov`: Mueve al registro indicado<sup id="1-link">[1](#1-note)</sup> como primer parámetro el valor hexadecimal indicado en el segundo argumento.
++ `mov`: Mueve al registro indicado<sup>[1](#notas)</sup> como primer parámetro el valor hexadecimal indicado en el segundo argumento.
 + `lor`: Carga al registro indicado como primer parámetro el valor del registro indicado en el segundo argumento.
 
 ### Instrucciones aritmeticas
@@ -26,4 +26,4 @@ Las instrucciones no son de un ancho fijo, sino que su tamaño puede variar de 8
 2. [Memoria de video](https://github.com/Mivip-org/mivip/wiki/Memoria-de-video)
 
 ## Notas
-&nbsp;&nbsp;<sup id="1-note">[1.](#1-link)</sup> En el caso de querer mover un carácter a la memoria de video también se debe usar esta instrucción, poniendo en el primer parámetro la posición de memoria a la que se desea mover el valor hexadecimal del carácter.
+&nbsp;&nbsp;<sup>[1.](#instrucciones-de-memoria)</sup> En el caso de querer mover un carácter a la memoria de video también se debe usar esta instrucción, poniendo en el primer parámetro la posición de memoria a la que se desea mover el valor hexadecimal del carácter.
