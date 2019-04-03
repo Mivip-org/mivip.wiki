@@ -1,4 +1,4 @@
-[Inicio](https://github.com/Mivip-org/mivip/wiki/Home) ([English](https://github.com/Mivip-org/mivip/wiki/Home))    
+[Inicio](https://github.com/Mivip-org/mivip/wiki/Home) ([English](https://github.com/Mivip-org/mivip/wiki/en:Home))    
 [Conjunto de instrucciones](https://github.com/Mivip-org/mivip/wiki/Conjunto-de-instrucciones) ([English](https://github.com/Mivip-org/mivip/wiki/en:Instruction-set))    
 [Diccionario hexadecimal](https://github.com/Mivip-org/mivip/wiki/Diccionario-hexadecimal) ([English](https://github.com/Mivip-org/mivip/wiki/en:Hexadecimal-dictionary))    
 [Memoria de video](https://github.com/Mivip-org/mivip/wiki/Memoria-de-video) ([English](https://github.com/Mivip-org/mivip/wiki/en:Video-memory))    
