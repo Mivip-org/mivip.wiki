@@ -16,7 +16,7 @@ The general purpose registers (GPR) are:
 These registers allow to store the result of arithmetic operations, memory positions, arbitrary values, etc.
 
 ### Program counter
-The program counter always points to the memory address of the instruction that is being executed. It can be identified as `PC`.
+The program counter always points to the memory address of the instruction that is being executed. It can be identified as `I01`.
 
 ## See also
 1. [Instruction set](https://github.com/Mivip-org/mivip/wiki/en:Instruction-set)
