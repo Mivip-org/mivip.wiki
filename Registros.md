@@ -16,7 +16,7 @@ Los registros de propósito general (GPR, por sus siglas en inglés) son:
 Estos registros permiten almacenar el resultado de operaciones aritméticas, posicones de memoria, valores arbitrarios, etc.
 
 ### Contador de programa
-El contador de programa siempre apunta a la dirección en memoria de la instrucción que se está ejecutando. Se puede identificar como `PC`.
+El contador de programa siempre apunta a la dirección en memoria de la instrucción que se está ejecutando. Se puede identificar como `I1`.
 
 ## Véase también
 1. [Conjunto de instrucciones](https://github.com/Mivip-org/mivip/wiki/Conjunto-de-instrucciones)
